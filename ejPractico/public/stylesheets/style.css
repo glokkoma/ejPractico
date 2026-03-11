@@ -1,0 +1,30 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+#map {
+  height: 100%;
+  width: 100%;
+}
+
+.nombre-monumento {
+  color: #0d6efd;
+  cursor: pointer;
+}
+
+.nombre-monumento:hover {
+  text-decoration: underline;
+}
+
+.btn-fav {
+  color: #6c757d;
+  border: 1px solid #6c757d;
+  background-color: transparent;
+  transition: all 0.2s;
+}
+
+.btn-fav:hover {
+  color: #fff;
+  background-color: #6c757d;
+}
